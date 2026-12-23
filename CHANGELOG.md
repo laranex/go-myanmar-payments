@@ -2,7 +2,7 @@
 
 All notable changes to `go-myanmar-payments` will be documented in this file.
 
-## v4.0.0 - Unreleased
+## v4.0.0 - 2026-12-23
 
 Initial release. The version number matches the other Laranex packages (`php-myanmar-payments`, `laravel-myanmar-payments`), so the module path carries the major version: import `github.com/laranex/go-myanmar-payments/v4` and its sub-packages (`.../v4/kbzpay`, `.../v4/wavepay`, `.../v4/wavepayminiapp`, `.../v4/ayapay`, `.../v4/yomammqr`, `.../v4/cybersource`).
 
